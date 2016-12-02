@@ -1,5 +1,6 @@
 Welcome to the react-boilerplate wiki!
 
+### Components
 - [\<Helmet /\>](https://github.com/nfl/react-helmet)
 
 ### Styles
