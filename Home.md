@@ -8,4 +8,5 @@ Welcome to the react-boilerplate wiki!
 - https://github.com/zeit/next.js/wiki/Global-styles-and-layouts
 
 ### Security
-- https://helmetjs.github.io/
+- https://helmetjs.github.io
+- https://github.com/analog-nico/hpp
